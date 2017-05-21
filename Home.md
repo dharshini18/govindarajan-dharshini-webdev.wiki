@@ -39,3 +39,20 @@ _Parent/Caretaker_
 * can chat with the teacher regarding any ideas, suggestions or improvements
 
 ***
+**Relationships between users**:
+* Teacher/tutor - organizes a group of students, coordinates with their parents, reports to the admin if new/retiring/quitting
+* Students - Reports to the teacher, collaborates with another student/students
+* Parent - interacts with the teacher
+* Admin - create/delete access to teachers
+
+***
+
+**Relationships between domain objects**:
+* Courses - Combination of audio and video (many to many relationship)
+* Video/Audio - Can be a part of course/courses (many to many relationship)
+* Test - Can be a part of a course (One to many relationship)
+* Classes/Team - can have multiple students (many to many relationship)
+* student - enrolled in a class (One to many relationship)
+
+***
+
