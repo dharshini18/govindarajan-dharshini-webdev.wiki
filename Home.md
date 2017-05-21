@@ -1,4 +1,4 @@
-# Welcome to my wiki!
+## Welcome to my project wiki!
 
 ![](https://i1.wp.com/www.knowingforsure.com/wp-content/uploads/2013/11/Knowledge.jpg?resize=350%2C200)
 
