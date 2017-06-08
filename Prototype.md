@@ -3,7 +3,6 @@ There are three types of users:
 * user
 * critic
 * admin 
-
 Log in using the necessary credentials and you will be redirected to the user-specific homepage. From the landing page, the user can click on the search button to look through the user's list. Selecting a user and clicking on "follow" would update the "following" list of the logged in user.
 "user" type user can follow other "user" type users of "critic" type users and cannot follow the admin since it is not displayed as a part of the existing users.
 
