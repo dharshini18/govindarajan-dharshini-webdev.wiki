@@ -2,20 +2,23 @@
 
 ![](https://i1.wp.com/www.knowingforsure.com/wp-content/uploads/2013/11/Knowledge.jpg?resize=350%2C200)
 
-**Problem Statement** - Create a Single page application that would allow users to search for Food trucks (based on the geography) or search for recipes based on parameters such as cuisine, course or ingredients.
+**Problem Statement** - Develop a Single page application that would allow users to search for Food trucks (based on the geography) and recipes (based on parameters such as cuisine, course, or ingredients).
 ***
 
-**Description**- The "unnamed" project is planned to be a Stand Alone Application that serves the purpose of helping users to find the status of Food trucks and the food they serve based on geography or filter out recipes that they can cook based on the course/cuisine/ingredients. The user will be able to save the recipes or their favorite food truck information, rate the same and comment on them if there are any suggestions and follow another user.
+**Description**- "unnamed project" is a Stand Alone Application that helps the users to find nearby Food trucks based on geography and lists the food they serve. The application allows users to search for food recipes based on the course, cuisine, and/or ingredients.
+
+The users can save these recipes and their favorite food truck information, rate them, and also provide comments/suggestions. Additionally, users can follow another user - provides a one stop shop to follow foodies for their reviews on food and restaurants and chefs for their new recipes and kitchen hacks are most sought after by the users.
 ***
 
 **Domain Objects**:
 1. Recipes - The recipes that the user can view/save/rate
 2. Food Truck - The Food Truck information that the user can view/save/rate
-3. Rating - The number of starts that a Domain object can be given
+3. Rating - The number of stars that a Domain object can be given
 4. Favorites - The list of favorites saved by the user
 
 ***
 **Human Users**:
+
 _Admin_
 * can add users/comments
 * can view the list of users
