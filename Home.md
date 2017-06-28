@@ -17,7 +17,7 @@ The users can save these recipes and their favorite food truck information, rate
 4. Favorites - The list of favorites saved by the user
 
 ***
-**Human Users**:
+**Users**:
 
 _Admin_
 * can add users/comments
