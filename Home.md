@@ -42,3 +42,18 @@ _General User_
 * Recipe/Food truck - Can be a part of favorite/favorites (many to many)
 ***
 
+***
+
+**Production Environment**:
+The application can be accessed using the following link : https://webdev-summer-17.herokuapp.com/project/index.html#!/
+
+**Pre-Configured Admin and User Credentials**:
+
+_Admin_
+* Username : 
+* Password : 
+
+_User_
+* Username : 
+* Password : 
+***
